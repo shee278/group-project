@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Bicycle Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>🚲 Online Bicycle Shop</h1>
+    </header>
+
+    <!-- Product Section -->
+    <section class="product-container">
+
+        <div class="product">
+            <img src="images/mountain bike.webp" alt="Mountain Bike">
+            <h3>Mountain Bike</h3>
+            <p>Ksh 18,800</p>
+            <button onclick="openModal('Mountain Bike', 18700)">View Details</button>
+        </div>
+
+        <div class="product">
+            <img src="images/road-bike.webp" alt="Road Bike">
+            <h3>Road Bike</h3>
+            <p>Ksh 22,600</p>
+            <button onclick="openModal('Road Bike', 22400)">View Details</button>
+        </div>
+
+        <div class="product">
+            <img src="images/mountain bike.webp" alt="Kids Bike">
+            <h3>Kids Bike</h3>
+            <p>Ksh 7,000</p>
+            <button onclick="openModal('Kids Bike', 7000)">View Details</button>
+        </div>
+
+    </section>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalPrice"></p>
+            <button id="orderBtn">Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
